@@ -1,0 +1,8 @@
+langchain==1.5.2
+langchain-openai==1.8.5
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+python-dotenv==1.2.3
+# for tests
+pytest==8.3.4
